@@ -70,8 +70,8 @@
     "@deepseek-ai/dsh-client-ui-slots": "link:../deepseek-harness/packages/client/ui-slots",
     "@deepseek-ai/schemastery": "link:../deepseek-harness/vendor/schemastery",
     "@types/node": "^22.20.0",
-    "@types/react": "~18.3.1",
-    "react": "^18.2.0",
+    "@types/react": "~19.3.2",
+    "react": "^19.3.1",
     "tsdown": "link:../deepseek-harness/node_modules/tsdown",
     "typescript": "^5.9.0"
   }
